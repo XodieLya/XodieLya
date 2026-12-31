@@ -14,19 +14,15 @@ Currently learning how to understand, monitor, detect, and investigate security 
 - Network Security
 - Threat Detection & Incident Response
 
-### Learning Journey
+### Current Focus
 
-- Linux fundamentals
-- Networking fundamentals
-- Python & Bash scripting
-- SIEM and security monitoring
-- Defensive security tools
+Building foundational cybersecurity knowledge through hands-on labs, experiments, and technical documentation.
 
 ## LEARNING
 
 ### Technologies & Tools
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=linux,python,bash,git" />
 </p>
 
@@ -39,7 +35,3 @@ Currently learning how to understand, monitor, detect, and investigate security 
 - Log Analysis
 - Security Monitoring
 - Incident Response
-
-### Current Focus
-
-Building foundational cybersecurity knowledge through hands-on labs, experiments, and technical documentation.
