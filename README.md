@@ -11,16 +11,13 @@ Currently learning how to understand, monitor, detect, and investigate security 
 - Blue Team & Security Operations Center (SOC)
 - Security Monitoring & Log Analysis
 - Linux System Administration
-- Network Security
-- Threat Detection & Incident Response
+- Drawing
+- Sing a song
+- Cycling
 
-### Current Focus
+<h2 align="center">LEARNING</h2>
 
-Building foundational cybersecurity knowledge through hands-on labs, experiments, and technical documentation.
-
-## LEARNING
-
-### Technologies & Tools
+<h3 align="center">Technologies & Tools</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,python,bash,git" />
@@ -35,3 +32,9 @@ Building foundational cybersecurity knowledge through hands-on labs, experiments
 - Log Analysis
 - Security Monitoring
 - Incident Response
+
+### Current Focus
+
+Building foundational cybersecurity knowledge through hands-on labs, experiments, and technical documentation.
+
+
