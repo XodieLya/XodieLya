@@ -22,6 +22,24 @@ Currently learning how to understand, monitor, detect, and investigate security 
 - SIEM and security monitoring
 - Defensive security tools
 
+## LEARNING
+
+### Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,python,bash,git" />
+</p>
+
+### Technical Fundamentals
+
+- Networking Fundamentals
+- TCP/IP
+- DNS & Subnetting
+- Linux Administration
+- Log Analysis
+- Security Monitoring
+- Incident Response
+
 ### Current Focus
 
 Building foundational cybersecurity knowledge through hands-on labs, experiments, and technical documentation.
