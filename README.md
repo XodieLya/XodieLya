@@ -12,7 +12,7 @@ Currently learning how to understand, monitor, detect, and investigate security 
   <img src="https://64.media.tumblr.com/3333a893da7adfbda0c5094488d26956/tumblr_olozznjQYm1qc9zfzo7_r2_250.gifv" align="right">
 </div>
 <li>
-  <b>UserName:</b> XodieLya
+  <b>Username:</b> XodieLya
 </li>
 <li>
   <b>Pronounce:</b> he/him
@@ -24,7 +24,7 @@ Currently learning how to understand, monitor, detect, and investigate security 
   <b>Hobbies:</b> drawing, read novel/comic/manhwa
 </li>
 <li>
-  <b>What i play:</b> Minecraft, osu, GeometryDash
+  <b>Games i play:</b> Minecraft, osu, GeometryDash
 </li>
 <br>
 <br>
