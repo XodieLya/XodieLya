@@ -11,22 +11,22 @@ Currently learning how to understand, monitor, detect, and investigate security 
 <div align="center">
   <img src="https://64.media.tumblr.com/3333a893da7adfbda0c5094488d26956/tumblr_olozznjQYm1qc9zfzo7_r2_250.gifv" align="right">
 </div>
-<li>
-  <b>Username:</b> XodieLya
-</li>
-<li>
-  <b>Pronounce:</b> he/him
-</li>
-<li>
-  <b>Age:</b> 18yo
-</li>
-<li>
-  <b>Hobbies:</b> drawing, read novel/comic/manhwa
-</li>
-<li>
-  <b>Games i play:</b> Minecraft, osu, GeometryDash
-</li>
-<br>
+  <ul>
+    <li>
+      <b>Username:</b> XodieLya</li>
+    <li>
+      <b>Pronounce:</b> he/him</li>
+    <li>
+      <b>Age:</b> 18yo</li>
+    <li>
+      <b>Waifu:</b> 志摩 リン | Shima Rin
+    <li>
+      <b>Waifu 2:</b> 엘리스 폰 아타락시아 | Alice Von Ataraxia
+    <li>
+      <b>Hobbies:</b> drawing, read novel/comic/manhwa</li>
+    <li>
+      <b>Games i play:</b> Minecraft, osu, GeometryDash</li>
+  </ul>
 <br>
 <br>
 
@@ -56,10 +56,10 @@ Building foundational cybersecurity knowledge through hands-on labs, experiments
 <table align="center">
   <tr>
     <td>
-      <img src="https://64.media.tumblr.com/8ed1474db430afdd2ac191ba5a62e73d/a2f42f91c411d5e2-6e/s400x600/658d8516fc2abe735e762dab3537bcda87d3391c.gifv" width="220">
+      <img src="https://64.media.tumblr.com/2927f53095bc335e1ee635da41c8ace0/c8d21eda06b80357-a3/s1280x1920/54111739f427b4244acb6e5675b63e778caaaebf.gifv" width="220">
     </td>
     <td>
-      <h1>Thank<br>you<br>for<br>reading</h1>
+      <h2><b>Thank<br>you<br>for<br>reading</b></h2>
     </td>
   </tr>
 </table>
